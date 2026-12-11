@@ -9,8 +9,8 @@ plugins {
 	java
 	id("io.spring.dependency-management") version "1.1.7" apply false
 	id("org.springframework.boot") version "4.1.2" apply false
-	id("com.diffplug.spotless") version "8.11.0"
-	id("com.github.spotbugs") version "6.5.13" apply false
+	id("com.diffplug.spotless") version "8.12.0"
+	id("com.github.spotbugs") version "6.5.15" apply false
 }
 
 group = "com.zen"
