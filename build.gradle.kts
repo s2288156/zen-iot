@@ -8,7 +8,7 @@ import io.spring.gradle.dependencymanagement.dsl.DependencyManagementExtension
 plugins {
 	java
 	id("io.spring.dependency-management") version "1.1.7" apply false
-	id("org.springframework.boot") version "4.2.0" apply false
+	id("org.springframework.boot") version "4.1.2" apply false
 	id("com.diffplug.spotless") version "8.12.0"
 	id("com.github.spotbugs") version "6.5.15" apply false
 }
@@ -71,7 +71,7 @@ subprojects {
 	// 版本只在根声明一次，子模块依赖一律不写版本号；接入新的第三方栈时在此追加 BOM
 	configure<DependencyManagementExtension> {
 		imports {
-			mavenBom("org.springframework.boot:spring-boot-dependencies:4.2.0")
+			mavenBom("org.springframework.boot:spring-boot-dependencies:4.1.2")
 			mavenBom("org.springframework.cloud:spring-cloud-dependencies:2025.1.4")
 			mavenBom("com.alibaba.cloud:spring-cloud-alibaba-dependencies:2025.1.0.0")
 			// common-security 以 api 暴露 jjwt 类型，版本必须在根统一管；模块局部 BOM 不会传递给消费方
@@ -81,7 +81,7 @@ subprojects {
 		dependencies {
 			dependency("com.tngtech.archunit:archunit-junit5:1.5.1")
 			// springdoc 同样不在任何已 import 的 BOM 里，就地钉住会让版本脱离根这一处唯一声明
-			dependency("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.1")
+			dependency("org.springdoc:springdoc-openapi-starter-webmvc-ui:3.2.0")
 		}
 	}
 
