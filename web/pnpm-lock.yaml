@@ -15,8 +15,8 @@ importers:
         specifier: ^5.108.4
         version: 5.108.4(@types/react@19.3.3)(react@19.3.1)
       antd:
-        specifier: 6.7.2
-        version: 6.7.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 6.7.3
+        version: 6.7.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -31,8 +31,8 @@ importers:
         version: 5.1.0(@types/react@19.3.3)(react@19.3.1)
     devDependencies:
       '@ant-design/cli':
-        specifier: 6.7.2
-        version: 6.7.2
+        specifier: 6.7.3
+        version: 6.7.3
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0)
@@ -87,8 +87,8 @@ importers:
 
 packages:
 
-  '@ant-design/cli@6.7.2':
-    resolution: {integrity: sha512-+6yCXdux34rtJ1hx/Z99mHhA/7buNjDBVQjfSUN/F138QtKLMMpMl8+sou0wiI4F0xkm72vjHKx7yx19lLnRMg==}
+  '@ant-design/cli@6.7.3':
+    resolution: {integrity: sha512-LNk9DvbvHKp2lym2G5pOePHmgmvdpvdMPSbY/OhW5WARX7uB9pNOIOoXx3kpyPqdkukBs0fi8XHb/RX76Yc4Vw==}
     engines: {node: '>=20.0.0'}
     hasBin: true
 
@@ -538,8 +538,8 @@ packages:
       react: '>=16.0.0'
       react-dom: '>=16.0.0'
 
-  '@rc-component/listy@1.4.0':
-    resolution: {integrity: sha512-enNtH2D3nU00qqP+YFxG3V3rnaXpN6HecFUIc/Q5SjxFmg8Ab20os1odn90Bam5y+ZIiOh52HUqvu4HwZv8pkQ==}
+  '@rc-component/listy@1.5.0':
+    resolution: {integrity: sha512-CaasGzuolTQ7GtE8iA8vDXh5DESb3AsA+3SsxOj1P24q4vRwl83r5aNfa8gEduwfmLnxsOm74MxGhC15Bk1MkA==}
     peerDependencies:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
@@ -1035,8 +1035,8 @@ packages:
     resolution: {integrity: sha512-Cxwpt2SfTzTtXcfOlzGEee8O+c+MmUgGrNiBcXnuWxuFJHe6a5Hz7qwhwe5OgaSYI0IJvkLqWX1ASG+cJOkEiA==}
     engines: {node: '>=10'}
 
-  antd@6.7.2:
-    resolution: {integrity: sha512-pOYblXwhVNTUMpRcp2765YYW4i8aq8s3SOZYlP0I/ALI7l9zynXCfofLn+oaEezQeZlvFQFJXXmzK4qr0dXHLw==}
+  antd@6.7.3:
+    resolution: {integrity: sha512-jNrCWpwsnRCVqZIgMpL/sVrk+ceXzTZ7/x3MetuqAVjWFsiPbc9QWn16jCGZz2U/Xgq+Lyq+kWzO60+B2Jlf5w==}
     peerDependencies:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
@@ -1971,7 +1971,7 @@ packages:
 
 snapshots:
 
-  '@ant-design/cli@6.7.2':
+  '@ant-design/cli@6.7.3':
     dependencies:
       cfonts: 3.3.1
       fast-glob: 3.3.3
@@ -2412,7 +2412,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@rc-component/listy@1.4.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@rc-component/listy@1.5.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@rc-component/motion': 1.4.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/portal': 2.2.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2906,7 +2906,7 @@ snapshots:
 
   ansi-styles@5.2.0: {}
 
-  antd@6.7.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  antd@6.7.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@ant-design/colors': 8.0.1
       '@ant-design/cssinjs': 2.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -2926,7 +2926,7 @@ snapshots:
       '@rc-component/image': 1.10.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/input': 1.4.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/input-number': 1.8.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@rc-component/listy': 1.4.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@rc-component/listy': 1.5.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/mentions': 1.14.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/menu': 1.6.3(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@rc-component/motion': 1.4.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
