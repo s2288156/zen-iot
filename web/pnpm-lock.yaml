@@ -15,8 +15,8 @@ importers:
         specifier: ^5.108.9
         version: 5.108.9(@types/react@19.3.4)(react@19.3.1)
       antd:
-        specifier: 6.7.4
-        version: 6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 6.7.5
+        version: 6.7.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -31,8 +31,8 @@ importers:
         version: 5.1.1(@types/react@19.3.4)(react@19.3.1)
     devDependencies:
       '@ant-design/cli':
-        specifier: 6.7.4
-        version: 6.7.4
+        specifier: 6.7.5
+        version: 6.7.5
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.17.0)
@@ -87,8 +87,8 @@ importers:
 
 packages:
 
-  '@ant-design/cli@6.7.4':
-    resolution: {integrity: sha512-9M0MGpICqCWXxWOjVk2y+1U4MBDZJxpwcOVPc42IxG21nq5mTjUKpCx4KTIkme2d15ZPw0FjH3mwLl3TXi0XQw==}
+  '@ant-design/cli@6.7.5':
+    resolution: {integrity: sha512-qqVhXfkrNVu+lC0v0r8lpHg7FwnMNxMvE8bJ7cbdjnv8kxzeHC+YHyOqG1S1WAjR7/2IO5NL/Iq64mfJxXfC2w==}
     engines: {node: '>=20.0.0'}
     hasBin: true
 
@@ -1041,8 +1041,8 @@ packages:
     resolution: {integrity: sha512-Cxwpt2SfTzTtXcfOlzGEee8O+c+MmUgGrNiBcXnuWxuFJHe6a5Hz7qwhwe5OgaSYI0IJvkLqWX1ASG+cJOkEiA==}
     engines: {node: '>=10'}
 
-  antd@6.7.4:
-    resolution: {integrity: sha512-M0NVtaZBAweChBV8425omB+2paBnLHE0n/T8ONzVUKEtdz1EZHnWRV2WCH1tIv1GbR6GSOt6xt/cFrG7kJA6MA==}
+  antd@6.7.5:
+    resolution: {integrity: sha512-UFsxUWkFANbD6dQfk5ym4DQqR7v87i0MqhwVhnu/fX8n+6r0vCYYP33tzyuRf8/pxlBdZ00YzzmNr0Q8KWglwg==}
     peerDependencies:
       react: '>=18.0.0'
       react-dom: '>=18.0.0'
@@ -1984,7 +1984,7 @@ packages:
 
 snapshots:
 
-  '@ant-design/cli@6.7.4':
+  '@ant-design/cli@6.7.5':
     dependencies:
       cfonts: 3.3.1
       fast-glob: 3.3.3
@@ -2925,7 +2925,7 @@ snapshots:
 
   ansi-styles@5.2.0: {}
 
-  antd@6.7.4(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  antd@6.7.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       '@ant-design/colors': 8.0.1
       '@ant-design/cssinjs': 2.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
